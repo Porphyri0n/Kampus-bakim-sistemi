@@ -1,42 +1,88 @@
-Kampüs Bakım ve Arıza Takip Sistemi
+🏫 Kampüs Bakım ve Arıza Takip Sistemi
 
-Kampüs Bakım Sistemi, üniversite yerleşkesi içerisindeki teknik arızaların, bakım taleplerinin ve onarım süreçlerinin dijital ortamda yönetilmesini sağlayan kapsamlı bir web uygulamasıdır. Öğrenciler, personel ve teknisyenler arasındaki iletişimi hızlandırarak arızaların en kısa sürede çözülmesini hedefler.
+Kampüs Bakım Sistemi, üniversite yerleşkesi içerisindeki teknik arızaların, bakım taleplerinin ve onarım süreçlerinin dijital ortamda, hızlı ve etkili bir şekilde yönetilmesini sağlayan kapsamlı bir web uygulamasıdır.
+
+🔗 Repository: https://github.com/Porphyri0n/Kampus-bakim-sistemi
+
+📋 İçindekiler
+
+Proje Hakkında
+
+Özellikler
+
+Teknolojiler
+
+Kurulum ve Çalıştırma
+
+Kullanım Senaryoları
+
+Geliştirici Ekibi
+
+Lisans
+
 🚀 Proje Hakkında
 
 Bu proje, kampüs içerisindeki (fakülteler, yemekhane, kütüphane vb.) donanım, elektrik, tesisat gibi kategorilerdeki sorunların raporlanması ve bu raporların ilgili teknik personele atanarak takibinin yapılması amacıyla geliştirilmiştir. Modern web teknolojileri kullanılarak, kullanıcı dostu ve mobil uyumlu bir arayüz sunar.
-Öne Çıkan Özellikler
 
-    Rol Bazlı Yetkilendirme: Yönetici (Admin), Teknisyen, Personel ve Öğrenci olmak üzere 4 farklı kullanıcı rolü.
+Öğrenciler ve personeller anlık bildirim yapabilirken, yöneticiler ve teknisyenler süreci şeffaf bir şekilde yönetebilir.
 
-    Anlık Arıza Bildirimi: Öğrenciler ve personeller, konum ve fotoğraf ekleyerek hızlıca arıza kaydı oluşturabilir.
+✨ Özellikler
 
-    Yönetici Paneli:
+👥 Rol Bazlı Yetkilendirme
 
-        Detaylı istatistikler ve grafiksel raporlar (Recharts ile).
+Yönetici (Admin): Tam yetkili sistem yönetimi.
 
-        Personel, kullanıcı, lokasyon ve kategori yönetimi.
+Teknisyen: Arıza giderme ve iş takibi.
 
-        Şirket/Kurum ayarları ve bakım modu kontrolü.
+Personel: İdari işlemler ve bildirim oluşturma.
 
-    Teknisyen Portalı: Kendisine atanan görevleri görüntüleme, durum güncelleme (İşlemde, Tamamlandı vb.) ve iş geçmişi takibi.
+Öğrenci: Arıza bildirimi ve takip.
 
-    Duyarlı Tasarım (Responsive): Tailwind CSS ile geliştirilmiş, hem masaüstü hem de mobil cihazlarda kusursuz çalışan arayüz.
+🔔 Anlık Bildirim ve Takip
 
-    Bulut Tabanlı Altyapı: Firebase Authentication ve Firestore Database ile güvenli ve gerçek zamanlı veri yönetimi.
+Konum ve fotoğraf destekli hızlı arıza kaydı oluşturma.
 
-🛠️ Kullanılan Teknolojiler
+Bildirimlerin durumunu (Sırada, İşlemde, Tamamlandı) canlı takip etme.
 
-Proje geliştirilirken aşağıdaki teknolojiler ve kütüphaneler kullanılmıştır:
+📊 Yönetici Paneli
 
-    Frontend: React (v19), TypeScript
+Detaylı istatistikler ve grafiksel raporlar.
 
-    Build Tool: Vite
+Personel, kullanıcı, lokasyon ve kategori yönetimi.
 
-    Backend & Veritabanı: Firebase (Firestore, Auth, Hosting)
+Sistem genel ayarları ve bakım modu.
 
-    Stil & UI: Tailwind CSS, Lucide React (İkonlar)
+📱 Duyarlı Tasarım (Responsive)
 
-    Veri Görselleştirme: Recharts
+Mobil ve masaüstü cihazlarla tam uyumlu modern arayüz.
+
+🛠 Teknolojiler
+
+Bu proje en güncel web teknolojileri kullanılarak geliştirilmiştir:
+
+Alan
+
+Teknoloji
+
+Frontend
+
+
+
+Build Tool
+
+
+
+Backend & DB
+
+(Firestore, Auth, Hosting)
+
+Stil & UI
+
+
+
+Grafikler
+
+
 
 ⚙️ Kurulum ve Çalıştırma
 
@@ -44,44 +90,45 @@ Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyi
 
 Ön Hazırlık: Bilgisayarınızda Node.js yüklü olmalıdır.
 
-    Projeyi Klonlayın:
-    Bash
+Projeyi Klonlayın:
 
-git clone https://github.com/Porphyri0n/Kampus-bakim-sistemi
-cd kampus-bakim-sistemi
+git clone [https://github.com/Porphyri0n/Kampus-bakim-sistemi.git](https://github.com/Porphyri0n/Kampus-bakim-sistemi.git)
+cd Kampus-bakim-sistemi
+
 
 Bağımlılıkları Yükleyin:
-Bash
 
 npm install
 
-Firebase Yapılandırması: Projenin çalışabilmesi için Firebase yapılandırmasına ihtiyacı vardır. src/firebase.ts (veya firebase.js) dosyasındaki yapılandırma ayarlarının kendi Firebase projenize bağlı olduğundan emin olun veya .env dosyanızı oluşturun.
+
+Firebase Yapılandırması:
+Projenin çalışabilmesi için Firebase yapılandırmasına ihtiyacı vardır. src/firebase.ts dosyasındaki ayarların kendi Firebase projenize bağlı olduğundan emin olun veya .env dosyanızı yapılandırın.
 
 Uygulamayı Başlatın:
-Bash
 
-    npm run dev
+npm run dev
 
-    Uygulama genellikle http://localhost:3000 adresinde çalışacaktır.
+
+Uygulama genellikle http://localhost:3000 adresinde çalışacaktır.
 
 📱 Kullanım Senaryoları
 
-    Yönetici Girişi: Sisteme tam erişim sağlar. Arıza havuzunu yönetir, teknisyen ataması yapar ve sistemin genel ayarlarını değiştirir.
+Yönetici Girişi: Sisteme tam erişim sağlar. Arıza havuzunu yönetir, teknisyen ataması yapar ve sistemin genel ayarlarını değiştirir.
 
-    Teknisyen Girişi: "Yapılacaklar" listesindeki görevleri üstlenir, arıza ile ilgili notlar ekler ve görevi tamamlar.
+Teknisyen Girişi: "Yapılacaklar" listesindeki görevleri üstlenir, arıza ile ilgili notlar ekler ve görevi tamamlar.
 
-    Öğrenci/Personel Girişi: Yeni bir arıza kaydı oluşturur, geçmiş bildirimlerinin durumunu (Sırada, Tamir Ediliyor, Tamamlandı) takip eder.
+Öğrenci/Personel Girişi: Yeni bir arıza kaydı oluşturur, geçmiş bildirimlerinin durumunu takip eder.
 
-    Not: Geliştirme aşamasında hızlı test için giriş ekranındaki hazır kullanıcı butonları kullanılabilir (Şifre: ankara.06).
+💡 İpucu: Geliştirme aşamasında hızlı test için giriş ekranındaki hazır kullanıcı butonları kullanılabilir (Varsayılan Şifre: ankara.06).
 
 👥 Geliştirici Ekibi
 
-Bu proje aşağıda isimleri belirtilen ekip tarafından geliştirilmiştir:
+Bu proje aşağıdaki ekip tarafından geliştirilmiştir:
 
-    Erdoğan Başer
+👨‍💻 Erdoğan Başer
 
-    Talha Yiğit
+👨‍💻 Talha Yiğit
 
-    Emir Koray Çoban
+👨‍💻 Emir Koray Çoban
 
-    Kemal Metehan Özpeker
+👨‍💻 Kemal Metehan Özpeker
