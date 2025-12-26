@@ -1,113 +1,113 @@
-# 🏫 Kampüs Bakım ve Arıza Takip Sistemi
+# 🏫 Campus Maintenance and Fault Tracking System
 
-Kampüs Bakım Sistemi, üniversite yerleşkesi içerisindeki teknik arızaların, bakım taleplerinin ve onarım süreçlerinin dijital ortamda, hızlı ve etkili bir şekilde yönetilmesini sağlayan kapsamlı bir web uygulamasıdır.
+The Campus Maintenance System is a comprehensive web application that enables fast and effective digital management of technical faults, maintenance requests, and repair processes within university campuses.
 
 🔗 **Repository:** [github.com/Porphyri0n/Kampus-bakim-sistemi](https://github.com/Porphyri0n/Kampus-bakim-sistemi)
 
 ---
 
-## 📋 İçindekiler
+## 📋 Table of Contents
 
-- [Proje Hakkında](#-proje-hakkında)
-- [Özellikler](#-özellikler)
-- [Teknolojiler](#-teknolojiler)
-- [Kurulum ve Çalıştırma](#️-kurulum-ve-çalıştırma)
-- [Kullanım Senaryoları](#-kullanım-senaryoları)
-- [Geliştirici Ekibi](#-geliştirici-ekibi)
-- [Lisans](#-lisans)
-
----
-
-## 🚀 Proje Hakkında
-
-Bu proje, kampüs içerisindeki (fakülteler, yemekhane, kütüphane vb.) donanım, elektrik, tesisat gibi kategorilerdeki sorunların raporlanması ve bu raporların ilgili teknik personele atanarak takibinin yapılması amacıyla geliştirilmiştir. Modern web teknolojileri kullanılarak, kullanıcı dostu ve mobil uyumlu bir arayüz sunar.
-
-Öğrenciler ve personeller anlık bildirim yapabilirken, yöneticiler ve teknisyenler süreci şeffaf bir şekilde yönetebilir.
+- [About the Project](#-about-the-project)
+- [Features](#-features)
+- [Technologies](#-technologies)
+- [Installation and Setup](#️-installation-and-setup)
+- [Usage Scenarios](#-usage-scenarios)
+- [Development Team](#-development-team)
+- [License](#-license)
 
 ---
 
-## ✨ Özellikler
+## 🚀 About the Project
 
-### 👥 Rol Bazlı Yetkilendirme
-- **Yönetici (Admin):** Tam yetkili sistem yönetimi
-- **Teknisyen:** Arıza giderme ve iş takibi
-- **Personel:** İdari işlemler ve bildirim oluşturma
-- **Öğrenci:** Arıza bildirimi ve takip
+This project was developed to report issues in categories such as hardware, electrical, and plumbing across campus facilities (faculties, cafeterias, libraries, etc.) and to track these reports by assigning them to relevant technical personnel. Built with modern web technologies, it offers a user-friendly and mobile-responsive interface.
 
-### 🔔 Anlık Bildirim ve Takip
-- Konum ve fotoğraf destekli hızlı arıza kaydı oluşturma
-- Bildirimlerin durumunu (Sırada, İşlemde, Tamamlandı) canlı takip etme
-
-### 📊 Yönetici Paneli
-- Detaylı istatistikler ve grafiksel raporlar
-- Personel, kullanıcı, lokasyon ve kategori yönetimi
-- Sistem genel ayarları ve bakım modu kontrolü
-
-### 📱 Duyarlı Tasarım (Responsive)
-- Mobil ve masaüstü cihazlarla tam uyumlu modern arayüz
+Students and staff can submit instant notifications, while administrators and technicians can manage the process transparently.
 
 ---
 
-## 🛠 Teknolojiler
+## ✨ Features
 
-Bu proje en güncel web teknolojileri kullanılarak geliştirilmiştir:
+### 👥 Role-Based Authorization
+- **Administrator (Admin):** Full system management privileges
+- **Technician:** Fault resolution and task tracking
+- **Staff:** Administrative operations and notification creation
+- **Student:** Fault reporting and tracking
 
-| Alan | Teknoloji | Açıklama |
-|------|-----------|----------|
-| **Frontend** | React (v19) | Kullanıcı arayüzü kütüphanesi |
-| **Dil** | TypeScript | Tip güvenliği ve ölçeklenebilirlik |
-| **Build Tool** | Vite | Hızlı geliştirme ve derleme aracı |
-| **Backend** | Firebase | Auth, Firestore ve Hosting servisleri |
-| **Stil** | Tailwind CSS | Modern ve hızlı CSS framework'ü |
-| **İkonlar** | Lucide React | Tutarlı ikon seti |
-| **Grafik** | Recharts | Veri görselleştirme kütüphanesi |
+### 🔔 Instant Notifications and Tracking
+- Quick fault record creation with location and photo support
+- Live tracking of notification status (Queued, In Progress, Completed)
+
+### 📊 Admin Dashboard
+- Detailed statistics and graphical reports
+- Personnel, user, location, and category management
+- System settings and maintenance mode control
+
+### 📱 Responsive Design
+- Fully compatible modern interface for mobile and desktop devices
 
 ---
 
-## ⚙️ Kurulum ve Çalıştırma
+## 🛠 Technologies
 
-Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyin:
+This project is built using the latest web technologies:
 
-### Ön Hazırlık
-Bilgisayarınızda [Node.js](https://nodejs.org/) yüklü olmalıdır.
+| Domain | Technology | Description |
+|--------|-----------|-------------|
+| **Frontend** | React (v19) | User interface library |
+| **Language** | TypeScript | Type safety and scalability |
+| **Build Tool** | Vite | Fast development and build tool |
+| **Backend** | Firebase | Auth, Firestore, and Hosting services |
+| **Styling** | Tailwind CSS | Modern and fast CSS framework |
+| **Icons** | Lucide React | Consistent icon set |
+| **Charts** | Recharts | Data visualization library |
 
-### 1. Projeyi Klonlayın
+---
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project in your local environment:
+
+### Prerequisites
+You must have [Node.js](https://nodejs.org/) installed on your computer.
+
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/Porphyri0n/Kampus-bakim-sistemi.git
 cd Kampus-bakim-sistemi
 ```
 
-### 2. Bağımlılıkları Yükleyin
+### 2. Install Dependencies
 ```bash
 npm install
 ```
 
-### 3. Firebase Yapılandırması
+### 3. Firebase Configuration
 
-Projenin çalışabilmesi için Firebase yapılandırmasına ihtiyacı vardır. `src/firebase.ts` dosyasındaki ayarların kendi Firebase projenize bağlı olduğundan emin olun veya `.env` dosyanızı yapılandırın.
+The project requires Firebase configuration to run. Make sure the settings in `src/firebase.ts` are connected to your own Firebase project, or configure your `.env` file.
 
-### 4. Uygulamayı Başlatın
+### 4. Start the Application
 ```bash
 npm run dev
 ```
 
-Uygulama genellikle `http://localhost:3000` adresinde çalışacaktır.
+The application will typically run at `http://localhost:3000`.
 
 ---
 
-## 📱 Kullanım Senaryoları
+## 📱 Usage Scenarios
 
-- **Yönetici Girişi:** Sisteme tam erişim sağlar. Arıza havuzunu yönetir, teknisyen ataması yapar ve sistemin genel ayarlarını değiştirir.
-- **Teknisyen Girişi:** "Yapılacaklar" listesindeki görevleri üstlenir, arıza ile ilgili notlar ekler ve görevi tamamlar.
-- **Öğrenci/Personel Girişi:** Yeni bir arıza kaydı oluşturur, geçmiş bildirimlerinin durumunu takip eder.
+- **Administrator Login:** Provides full system access. Manages the fault pool, assigns technicians, and modifies general system settings.
+- **Technician Login:** Takes on tasks from the "To-Do" list, adds notes related to faults, and completes tasks.
+- **Student/Staff Login:** Creates new fault records and tracks the status of previous notifications.
 
-> 💡 **İpucu:** Geliştirme aşamasında hızlı test için giriş ekranındaki hazır kullanıcı butonları kullanılabilir (Varsayılan Şifre: `ankara.06`).
+> 💡 **Tip:** For quick testing during development, you can use the ready-made user buttons on the login screen (Default Password: `ankara.06`).
 
 ---
 
-## 👥 Geliştirici Ekibi
+## 👥 Development Team
 
-Bu proje aşağıdaki ekip tarafından geliştirilmiştir:
+This project was developed by the following team:
 
 - 👨‍💻 **Erdoğan Başer**
 - 👨‍💻 **Talha Yiğit**
