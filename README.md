@@ -2,7 +2,6 @@
 
 The Campus Maintenance System is a comprehensive web application that enables fast and effective digital management of technical faults, maintenance requests, and repair processes within university campuses.
 
-🔗 **Repository:** [github.com/Porphyri0n/Kampus-bakim-sistemi](https://github.com/Porphyri0n/Kampus-bakim-sistemi)
 
 ---
 
