@@ -3,6 +3,14 @@ export type Role = 'admin' | 'technician' | 'staff';
 export type TicketStatus = 'open' | 'assigned' | 'in_progress' | 'completed' | 'closed';
 export type Priority = '0' | '1' | '2'; // 0: Low, 1: Normal, 2: High
 
+
+export interface User {
+  id: string;
+  fullName: string;
+  email: string;
+  department: string;
+}
+
 export interface Staff {
   id: string;
   fullName: string;
@@ -10,13 +18,6 @@ export interface Staff {
   role: Role;
   department: string;
   status?: 'active' | 'pending'; // New field for registration status
-}
-
-export interface User {
-  id: string;
-  fullName: string;
-  email: string;
-  department: string;
 }
 
 // Union type for the active session
